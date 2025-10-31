@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MPCS</title>
+    <link rel="stylesheet" href="head.css">
+    <!-- Font Awesome (1 version) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- ScrollReveal (1 version) -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- Glide.js (1 version) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/css/glide.core.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/glide.min.js"></script>
+    <!-- Typed.js -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="images/favicon-1.ico" type="image/x-icon" />
+</head>
+
+<body>
+
+    <!-- Secondary Header -->
+    <div class="secondary-header" id="secondaryHeader">
+        <div class="quick-links">
+            <a href="mailto:motherprovidenciasch@gmail.com"><i class="fas fa-envelope"></i>
+                motherprovidenciasch@gmail.com</a>
+            <a href="tel:+233207563043"><i class="fas fa-phone"></i> 0207563043</a>
+            <a href="tel:+233551111186"><i class="fas fa-phone"></i> 0551111186</a>
+            <a href="#"><i class="fas fa-map-marker-alt"></i> Adenta, New Legon(Rosa - Rosa)</a>
+            <a href="#"><i class="fas fa-clock"></i> 8:00am - 4:00pm (Mon-Fri)</a>
+        </div>
+        <div class="social-media">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search..." />
+            <a href="#" id="searchLink"><i class="fas fa-search"></i></a>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header" id="mainHeader">
+        <div class="logo">
+            <img src="img/mlogo.png" alt="School Logo">
+            <h2>Mother Providencia Catholic School</h2>
+        </div>
+        <!-- Desktop Navigation -->
+        <nav>
+            <ul class="desktop-menu">
+                <li><a href="../home/index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li>
+                    <a href="#"><i class="fas fa-info-circle"></i> About Us</a>
+                    <ul class="submenu">
+                        <li><a href="../head/head.html">Headmistress Message</a></li>
+                        <li><a href="../about us/about.html">Our History</a></li>
+                        <li><a href="../board/board.html">School Management</a></li>
+                        <li><a href="../student/std.html">Student Leadership</a></li>
+                        <li><a href="../School anthem/anthem.html">School Anthem/Hymn</a></li>
+                        <li><a href="../Hall-of-fame/hall-of-fame.html">Alumni / Hall Of Fame</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#"><i class="fas fa-book"></i> Academics</a>
+                    <ul class="submenu">
+                        <li><a href="../Academics/curriculum.html">Curriculum</a></li>
+                        <li><a href="../staff/staff.html">Staff / Department</a></li>
+                        <li><a href="../Academics/presch/presch.html">Pre-School</a></li>
+                        <li><a href="../Academics/primary/primary.html">Primary</a></li>
+                        <li><a href="../Academics/jhs/jhs.html">JHS</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu">
+                    <a href="#"><i class="fas fa-newspaper"></i> News & Events +</a>
+                    <ul class="submenu">
+                        <li><a href="/latest news/latest1.html">News and Updates</a></li>
+                        <li><a href="#">Archived News</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu">
+                    <a href="#"><i class="fas fa-user"></i> Admissions +</a>
+                    <ul class="submenu">
+                        <li><a href="../admission/admission.html">Admission Procedure</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu">
+                    <a href="../pta/facility.html"><i class="fas fa-school"></i> Facilities </a>
+                </li>
+                <li class="has-submenu">
+                    <a href="#"><i class="fas fa-heart"></i> Activities +</a>
+                    <ul class="submenu">
+                        <li><a href="/Activities/activities.html">Spiritual & Social Guidance</a></li>
+                    </ul>
+
+                <li class="has-submenu">
+                    <a href="#"><i class="fas fa-image"></i> Gallery</a>
+                    <ul class="submenu">
+                        <li><a href="../gallery/gallery.html">Photo Gallery</a></li>
+                        <li><a href="../gallery/gallery.html">Video Gallery</a></li>
+                    </ul>
+                </li>
+                <li><a href="../contact/contact.html"><i class="fas fa-phone"></i> Contact Us</a></li>
+            </ul>
+        </nav>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <img src="img/mlogo.png" alt="School Logo" height="50">
+            <h2>Mother Providencia Catholic School</h2>
+            <button class="close-menu-btn" id="closeMenuBtn">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <ul class="mobile-nav">
+            <li>
+                <a href="../home/index.html">
+                    <span><i class="fas fa-home"></i> Home</span>
+                </a>
+            </li>
+
+            <li class="has-submenu">
+                <a href="#">
+                    <span><i class="fas fa-info-circle"></i> About Us</span>
+                    <span class="submenu-trigger"><i class="fas fa-chevron-down"></i></span>
+                </a>
+                <ul class="mobile-submenu">
+                    <li><a href="../head/head.html">Headmistress Message</a></li>
+                    <li><a href="../about us/about.html">Our History</a></li>
+                    <li><a href="../board/board.html">School Management</a></li>
+                    <li><a href="../student/std.html">Student Leadership</a></li>
+                    <li><a href="../School anthem/anthem.html">School Anthem/Hymn</a></li>
+                    <li><a href="../Hall-of-fame/hall-of-fame.html">Alumni / Hall Of Fame</a></li>
+                </ul>
+            </li>
+
+            <li class="has-submenu">
+                <a href="#">
+                    <span><i class="fas fa-book"></i> Academics</span>
+                    <span class="submenu-trigger"><i class="fas fa-chevron-down"></i></span>
+                </a>
+                <ul class="mobile-submenu">
+                    <li><a href="../Academics/curriculum.html">Curriculum</a></li>
+                    <li><a href="../staff/staff.html">Staff / Department</a></li>
+                    <li><a href="../Academics/presch/presch.html">Pre-School</a></li>
+                    <li><a href="../Academics/primary/primary.html">Primary</a></li>
+                    <li><a href="../Academics/jhs/jhs.html">JHS</a></li>
+                </ul>
+            </li>
+
+            <li class="has-submenu">
+                <a href="#">
+                    <span><i class="fas fa-newspaper"></i> News & Events</span>
+                    <span class="submenu-trigger"><i class="fas fa-chevron-down"></i></span>
+                </a>
+                <ul class="mobile-submenu">
+                    <li><a href="/latest news/latest1.html">News and Updates</a></li>
+                    <li><a href="#">Archived News</a></li>
+                </ul>
+            </li>
+            <li class="has-submenu">
+                <a href="#">
+                    <span><i class="fas fa-user"></i> Admissions</span>
+                    <span class="submenu-trigger"><i class="fas fa-chevron-down"></i></span>
+                </a>
+                <ul class="mobile-submenu">
+                    <li><a href="../admission/admission.html">Admission Procedure</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </li>
+
+            <li class="has-submenu">
+                <a href="/pta/facility.html">
+                    <span><i class="fas fa-user"></i> Facilities</span>
+                </a>
+            </li>
+
+            <li class="has-submenu">
+                <a href="#">
+                    <span><i class="fas fa-heart"></i> Activities</span>
+                    <span class="submenu-trigger"><i class="fas fa-chevron-down"></i></span>
+                </a>
+                <ul class="mobile-submenu">
+                    <li><a href="../Activities/activities.html">Spiritual & Social Guidance</a></li>
+                </ul>
+            </li>
+
+            <li class="has-submenu">
+                <a href="#">
+                    <span><i class="fas fa-image"></i> Gallery</span>
+                    <span class="submenu-trigger"><i class="fas fa-chevron-down"></i></span>
+                </a>
+                <ul class="mobile-submenu">
+                    <li><a href="../gallery/gallery.html">Photo Gallery</a></li>
+                    <li><a href="#"><Video> Gallery</Video></a></li>
+                </ul>
+            </li>
+            <li><a href="../contact/contact.html"><i class="fas fa-phone"></i> Contact Us</a></li>
+        </ul>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const closeMenuBtn = document.getElementById('closeMenuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const menuOverlay = document.getElementById('menuOverlay');
+            const submenuTriggers = document.querySelectorAll('.submenu-trigger');
+
+            // Toggle mobile menu
+            function toggleMobileMenu() {
+                mobileMenu.classList.toggle('active');
+                menuOverlay.classList.toggle('active');
+                document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+            }
+
+            // Toggle submenus
+            submenuTriggers.forEach(trigger => {
+                trigger.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const submenu = this.parentElement.nextElementSibling;
+                    const icon = this.querySelector('i');
+
+                    submenu.classList.toggle('active');
+                    icon.classList.toggle('fa-chevron-down');
+                    icon.classList.toggle('fa-chevron-up');
+                });
+            });
+
+            // Swipe to close functionality
+            let touchStartX = 0;
+            let touchEndX = 0;
+
+            mobileMenu.addEventListener('touchstart', function (e) {
+                touchStartX = e.changedTouches[0].screenX;
+            }, false);
+
+            mobileMenu.addEventListener('touchend', function (e) {
+                touchEndX = e.changedTouches[0].screenX;
+                if (touchStartX - touchEndX > 100) {
+                    toggleMobileMenu();
+                }
+            }, false);
+
+            // Event listeners
+            mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+            closeMenuBtn.addEventListener('click', toggleMobileMenu);
+            menuOverlay.addEventListener('click', toggleMobileMenu);
+
+            // Sticky header
+            window.addEventListener('scroll', function () {
+                const secondaryHeader = document.getElementById('secondaryHeader');
+                const mainHeader = document.getElementById('mainHeader');
+
+                if (window.scrollY > 100) {
+                    secondaryHeader.style.top = '-50px';
+                    mainHeader.classList.add('fixed');
+                } else {
+                    secondaryHeader.style.top = '0';
+                    mainHeader.classList.remove('fixed');
+                }
+            });
+        });
+    </script>
+
+    <!-- HEADTEACHER BANNER SECTION -->
+    <section class="headteacher-banner">
+        <img src="img/headff.png" alt="Headteacher" class="headteacher-banner-img" />
+    </section>
+
+
+
+
+    <div style="background-color: #3610a0; padding: 10px;">
+        <marquee scrollamount="5" width="100%" style="color: white;">
+            “Education is the most powerful weapon which you can use to change the world.” – Nelson Mandela
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            📅 Admissions Now Open! Enroll Today and Join the Journey of Excellence.
+        </marquee>
+    </div>
+
+
+
+    <section class="welcome-section">
+        <div class="container">
+            <div class="content-wrapper">
+                <!-- Text Content -->
+                <div class="text-content">
+                    <h2>Message From The Headteacher </h2>
+                    <p>Greetings in the name of our Lord Jesus Christ!</p>
+                    <p>As we strive to forge ahead during this 2025/2026 academic year in the pursuit of excellence in
+                        all that we do, an opportunity has presented itself to us which is the development of a website
+                        for our young and determined school. </p>
+                    <p>You are fully aware that MPCS is striving to provide a high-quality holistic Catholic education
+                        which will enable her rub shoulders with other Catholic Schools in the Archdiocese and by
+                        extension in the whole country. The school also endeavors to undertake an enrolment drive to
+                        increase enrolments at all levels while trumpeting our academic achievements.
+                    </p>
+
+                    <p>The MPCS website has therefore come at an opportune time to enable us push this agenda forward.
+                    </p>
+
+                    <p>In view of this, it is our fervent hope that all Stakeholders of the school will contribute
+                        meaningfully and responsibly to the achievement of these ideals.
+                        We pledge as the school Board to provide the strategic direction for the school while playing
+                        its crucial role in the governance and management of the school.
+                    </p>
+
+                    <p>We wish the school success in all its endeavors.</p>
+
+                    <p class="signature"><strong>Sincerely,</strong><br>
+                        <strong>Rev. Sr. MaryJoe Ocansey </strong><br>
+                        <strong>Head Teacher </strong>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    
+    <!-- WHY CHOSE USE  -->
+    <section class="why-choose-us scroll-in" id="why-choose-us">
+        <div class="content">
+            <h2>Why choose us</h2>
+            <p>
+                We are a school that provides a holistic and nurturing environment for learners of all ages,
+                from crèche to JHS. We are committed to providing high-quality education that will help your
+                child reach their full potential.
+            </p>
+        </div>
+
+        <div class="image-area">
+            <img id="slideshow-image" src="img/meeting-04.png" alt="Why Choose Us">
+        </div>
+
+        <div class="progress-area">
+            <p><strong>Comprehensive Education</strong><span>100%</span></p>
+            <div class="progress-bar">
+                <div class="bar-fill"></div>
+            </div>
+
+            <p><strong>Experienced and Dedicated Facilitators</strong><span>100%</span></p>
+            <div class="progress-bar">
+                <div class="bar-fill"></div>
+            </div>
+
+            <p><strong>Holistic Development</strong><span>100%</span></p>
+            <div class="progress-bar">
+                <div class="bar-fill"></div>
+            </div>
+
+            <p><strong>Supportive Learning Environment</strong><span>100%</span></p>
+            <div class="progress-bar">
+                <div class="bar-fill"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOSE USE  -->
+    <script>
+        const images = [
+            'img/CUR.png',
+            'img/ba11.PNG',
+            'img/ban3.PNG',
+            'img/cur2.png'
+        ];
+
+        let index = 0;
+        const imageElement = document.getElementById('slideshow-image');
+
+        setInterval(() => {
+            imageElement.classList.add('zoom'); // Trigger zoom
+
+            setTimeout(() => {
+                index = (index + 1) % images.length;
+                imageElement.src = images[index];
+                imageElement.classList.remove('zoom'); // Reset zoom
+            }, 800); // Change image before next zoom ends
+        }, 4000);
+    </script>
+    <script>
+        // Scroll-in animation script
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+
+        document.querySelectorAll('.scroll-in').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+
+   
+
+    <!-- FOOTER  -->
+    <footer class="footer-area">
+        <div class="footer-wave-box">
+            <div class="footer-wave footer-animation"></div>
+        </div>
+        <div class="main">
+            <div class="footer">
+
+                <div class="single-footer logo-footer">
+                    <img src="img/logo.jpg" alt="School Logo" class="footer-logo">
+                    <!-- replace img path and filename accordingly -->
+
+                    <div class="single-footer footer-social-container">
+                        <div class="footer-social">
+                            <a href="https://www.facebook.com/share/p/1AdYZXeDPi/"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://youtu.be/nnHn_wD_W-M"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="single-footer">
+                    <h4>Main Menu</h4>
+                    <ul>
+                        <li><a href="../home/index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="../about us/about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="../admission/admission.html"><i class="fas fa-chevron-right"></i> Admission</a>
+                        </li>
+                        <li><a href="../gallery/gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+                        <li><a href="../pta/facility.html"><i class="fas fa-chevron-right"></i> Facilities</a></li>
+
+                    </ul>
+                </div>
+
+                <div class="single-footer">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../latest news/latest1.html"><i class="fas fa-chevron-right"></i> News &
+                                Updates</a></li>
+                        <li><a href="../Academics/presch/presch.html"><i class="fas fa-chevron-right"></i>
+                                Pre-School</a></li>
+                        <li><a href="../Academics/primary/primary.html"><i class="fas fa-chevron-right"></i> Primary</a>
+                        </li>
+                        <li><a href="../Academics/jhs/jhs.html"><i class="fas fa-chevron-right"></i> JHS</a></li>
+                        <li><a href="../about us/about.html"><i class="fas fa-chevron-right"></i> Our History</a></li>
+                    </ul>
+                </div>
+
+                <div class="single-footer">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><a href="../contact/contact.html"><i class="fas fa-map-marker-alt"></i> Adenta, New Legon
+                                (Rosa - Rosa)</a></li>
+                        <li><a href="tel:0207563043"><i class="fas fa-mobile-alt"></i> 0207563043</a></li>
+                        <li><a href="tel:0551111186"><i class="fas fa-mobile-alt"></i> 0551111186</a></li>
+                        <li><a href="mailto:motherprovidenciasch@gmail.com"><i class="far fa-envelope"></i>
+                                motherprovidenciasch@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copy">
+                <p>&copy; 2025 All Rights Reserved</p>
+                <p class="powered-by">Powered by <a href="https://innovexlabs.com" target="_blank">InnovexLabs</a></p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Scrolling button -->
+    <button id="scrollTopBtn">&#8679;</button>
+
+    <!-- BOTTOM SCROLLING BUTTON Section -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            var scrollTopBtn = document.getElementById("scrollTopBtn");
+
+            // Debugging: Log if button is found
+            if (scrollTopBtn) {
+                console.log("Scroll-to-Top button found.");
+            } else {
+                console.error("Scroll-to-Top button NOT found!");
+            }
+
+            // Show button when scrolling
+            window.onscroll = function () {
+                console.log("Scrolling..."); // Debugging log
+
+                if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                    console.log("Showing button");
+                    scrollTopBtn.style.display = "block";
+                } else {
+                    console.log("Hiding button");
+                    scrollTopBtn.style.display = "none";
+                }
+            };
+
+            // Scroll to top on button click
+            scrollTopBtn.addEventListener("click", function () {
+                console.log("Button clicked - scrolling to top.");
+                window.scrollTo({
+                    top: 0,
+                    behavior: "smooth"
+                });
+            });
+        });
+    </script>
+
+
+
+    
+
+
+
+    <!-- ICON FOR SCROLLING BACK TO TOP -->
+    <button id="scrollTopBtn">&#8679;</button>
+
+
+    <!-- WELCOME  Scroll Animation -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            function revealOnScroll() {
+                let welcomeSection = document.querySelector(".welcome-section");
+                let sectionPosition = welcomeSection.getBoundingClientRect().top;
+                let screenPosition = window.innerHeight / 1.3;
+
+                if (sectionPosition < screenPosition) {
+                    welcomeSection.classList.add("visible");
+                }
+            }
+
+            window.addEventListener("scroll", revealOnScroll);
+        });
+    </script>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
